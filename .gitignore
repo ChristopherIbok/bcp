@@ -1,0 +1,8 @@
+# Local Netlify folder
+.netlify
+# macOS
+.DS_Store
+# local Claude/Netlify agent skills (tooling, not site code)
+.claude/
+# Build output (regenerate with: python3 build.py)
+dist/
