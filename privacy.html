@@ -1,139 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy · Business Carpentry Podcast</title>
-<meta name="description" content="How the Business Carpentry Podcast website handles personal information.">
-<meta name="theme-color" content="#6910e8">
-<link rel="canonical" href="https://businesscarpentry.vercel.app/privacy">
-<link rel="icon" type="image/svg+xml" href="/assets/mark-purple.svg">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Sora:wght@300..700&display=swap" rel="stylesheet">
-<style>
-@font-face{font-family:"Bricolage Grotesque Local";src:url(/assets/fonts/BricolageGrotesque-Variable.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
-:root{--pur:#6910e8;--deeper:#1c0549;--yel:#fff200;--bg:light-dark(#fff,#12052b);--ink:light-dark(#000,#f4efff);--soft:light-dark(#45405a,#c3b4e3);--hd:light-dark(#6910e8,#fff);--panel:light-dark(#f4eefe,#1e0b40);--line:light-dark(#e2d6fb,#34195f);--acc:light-dark(#6910e8,#fff200);color-scheme:light dark}
-*{box-sizing:border-box}
-html{scroll-padding-top:90px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 Sora,system-ui,sans-serif;-webkit-text-size-adjust:100%}
-a{color:var(--acc);text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 6px var(--deeper);border-radius:4px}
-.skip{position:absolute;left:12px;top:-60px;z-index:9;background:var(--yel);color:#000;padding:10px 16px;border-radius:8px;font-weight:700}.skip:focus{top:10px}
-header{position:sticky;top:0;z-index:5;background:var(--pur);color:#fff}
-header .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px max(5vw,16px)}
-header img{height:58px;width:auto;display:block}
-header a.back{color:#fff;text-decoration:none;font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;border:2px solid #ffffff59}
-header a.back:hover{background:#ffffff1f}
-.hero{background:var(--panel);padding:clamp(40px,6vw,80px) max(5vw,16px) clamp(28px,4vw,48px)}
-.hero .in,main{max-width:760px;margin:0 auto}
-.kick{font-weight:600;font-size:15px;display:inline-flex;gap:8px;align-items:center;margin-bottom:10px}
-.kick::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--yel)}
-h1,h2,h3{font-family:"Bricolage Grotesque","Bricolage Grotesque Local",Sora,sans-serif;letter-spacing:-.02em;line-height:1.1;color:var(--hd)}
-h1{font-size:clamp(40px,6vw,64px);margin:0 0 12px;font-weight:800}
-.meta{color:var(--soft);margin:0;font-size:15px}
-.summary{background:var(--bg);border:1px solid var(--line);border-left:6px solid var(--yel);border-radius:16px;padding:18px 22px;margin-top:24px}
-.summary b{display:block;font-family:"Bricolage Grotesque","Bricolage Grotesque Local",sans-serif;font-size:19px;margin-bottom:4px}
-.summary ul{margin:6px 0 0;padding-left:20px}
-main{padding:clamp(28px,4vw,48px) max(5vw,16px) clamp(48px,6vw,80px)}
-.toc{background:var(--panel);border-radius:16px;padding:18px 22px;margin-bottom:28px}
-.toc b{font-family:"Bricolage Grotesque","Bricolage Grotesque Local",sans-serif}
-.toc ol{margin:8px 0 0;padding-left:22px;columns:2 240px;column-gap:28px}
-.toc li{margin:2px 0}
-h2{font-size:clamp(24px,3vw,30px);margin:40px 0 10px;font-weight:800}
-h3{font-size:20px;margin:24px 0 6px}
-p,li{max-width:68ch}
-ul li{margin:4px 0}
-footer{background:var(--deeper);color:#fff;padding:28px max(5vw,16px) calc(28px + env(safe-area-inset-bottom,0px))}
-footer .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:14px;color:#cdb8f5}
-footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
-footer a{color:#fff;text-decoration:none;display:inline-block;padding:6px 0}
-footer a:hover,footer a[aria-current=page]{text-decoration:underline;text-decoration-color:var(--yel)}
-@media print{header,footer,.toc,.skip{display:none}body{font-size:12pt}}
-</style>
-</head>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy · Business Carpentry Podcast</title><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet"><link rel="icon" href="img/bcp-favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="legal.css"></head>
 <body>
-<a class="skip" href="#content">Skip to the content</a>
-<header><div class="in">
-  <a href="/" aria-label="Business Carpentry Podcast home"><img src="/assets/logo-white.svg" width="470" height="188" alt="Business Carpentry Podcast"></a>
-  <a class="back" href="/"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to the site</a>
-</div></header>
-<section class="hero"><div class="in">
-  <div class="kick">Legal</div>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Effective 13 December 2026 · Last updated 13 December 2026</p>
-  <div class="summary"><b>In short</b><ul><li>No accounts, analytics or ads, and no cookies of our own.</li><li>If you send a partnership enquiry, we use your details only to reply to it.</li><li>Our host (Vercel) and Google Fonts receive basic technical data, like your IP address, when the page loads.</li><li>YouTube only loads when you press play.</li></ul></div>
-</div></section>
-<main id="content">
-<nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#who">Who we are</a></li><li><a href="#collect">What we collect</a></li><li><a href="#hosting">Hosting and server logs</a></li><li><a href="#third">Services we use</a></li><li><a href="#messages">When you contact us</a></li><li><a href="#cookies">Cookies</a></li><li><a href="#links">Links to other sites</a></li><li><a href="#children">Children</a></li><li><a href="#transfers">Where data is processed</a></li><li><a href="#rights">Your rights</a></li><li><a href="#changes">Changes to this policy</a></li><li><a href="#contact">Contact us</a></li></ol></nav>
+<header><div class="wrap"><a class='brand' href='/'><img src="img/bcp-horizontal-white.svg" alt="Business Carpentry Podcast, home"></a><h1>Privacy Policy</h1><span class="bar"></span></div></header>
+<main>
+<p class="muted">Effective 3 December 2026</p>
+<p>This policy explains how Business Carpentry Podcast ("BCP", "we") handles data in <strong>BCP Scheduler</strong>, the tool we use to publish content to our own social media accounts on YouTube, Facebook, Instagram, Threads, TikTok and LinkedIn. BCP Scheduler is used only by the BCP team. It is not a public service and members of the public cannot sign in to it.</p>
 
-<h2 id="who">1. Who we are</h2>
-<p>This website, businesscarpentry.vercel.app, is the home of the Business Carpentry Podcast. The podcast and this website are produced by Business Carpentry (“we”, “us”). NEEDMO CONSULTING SERVICES is the show’s official partner and does not run this website.</p>
-<p>This policy explains what personal information is involved when you visit the website, and the choices you have.</p>
-
-<h2 id="collect">2. What we collect</h2>
-<p>We built this website to need as little of your information as possible:</p>
+<h2>What data we access</h2>
+<p>When we connect one of our own accounts, the platform gives BCP Scheduler permission to access:</p>
 <ul>
-  <li>There are no accounts, sign-ups or comment boxes. The only form is the <a href="/partner">partnership enquiry form</a>, which you choose whether to fill in.</li>
-  <li>We do not use analytics, tracking pixels or advertising.</li>
-  <li>The website does not set its own cookies.</li>
+<li>Basic account details: name, username, profile picture and account or page ID.</li>
+<li>Access tokens that let the tool publish on our behalf.</li>
+<li>The posts, captions, images and videos we create and schedule.</li>
+<li>Performance figures for our own accounts and posts, such as views, likes, comments and follower counts.</li>
+<li>Public comments left on our own posts, so we can read and reply to them.</li>
 </ul>
-<p>Some information is still handled when the page loads, by our hosting provider and by the services described below.</p>
+<p>We do not access the private data of other people's accounts.</p>
 
-<h2 id="hosting">3. Hosting and server logs</h2>
-<p>The website is hosted by Vercel. To deliver pages and keep the service secure, Vercel’s servers automatically receive technical information with every request, such as your IP address, browser and device type, the page requested, and the date and time. This information is used to run, secure and troubleshoot the website, and is kept in line with <a href="https://vercel.com/legal/privacy-policy" rel="noopener">Vercel’s privacy policy</a>.</p>
+<h2>How we use it</h2>
+<p>We use this data only to schedule and publish our own content, reply to comments on our own posts, and review how our content performs.</p>
 
-<h2 id="third">4. Services we use</h2>
-<h3>Google Fonts</h3>
-<p>The website loads its typefaces from Google Fonts. When it does, your browser connects to Google’s servers, which receive your IP address and browser information. Google describes how it handles this in the <a href="https://developers.google.com/fonts/faq/privacy" rel="noopener">Google Fonts privacy FAQ</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
-<h3>YouTube</h3>
-<p>Episodes play through YouTube. The video player is not loaded until you press play, and it uses YouTube’s privacy-enhanced mode (youtube-nocookie.com). Once you press play, the video is served by YouTube, which may set cookies or use similar technologies and collect information about your viewing under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. If you would rather not use the embedded player, you can watch on the YouTube website or app instead.</p>
+<h2>Where it is stored</h2>
+<p>Account details, tokens and scheduled posts are stored on a computer controlled by BCP. Images and videos we upload for publishing are stored in our Cloudflare R2 storage so that each platform can retrieve them when a post is published.</p>
 
-<h2 id="messages">5. When you contact us</h2>
-<h3>Partnership enquiry form</h3>
-<p>If you send an enquiry through our <a href="/partner">partnership form</a>, we receive what you enter: your name, company or brand, email address and message, the partnership option you chose, and anything optional you add, such as your role, phone or WhatsApp number, website, the type of support and your preferred timing.</p>
+<h2>Sharing</h2>
+<p>We do not sell, rent or share this data with anyone. Content is sent only to the platform it is being published on, as part of publishing it.</p>
+
+<h2>How long we keep it</h2>
+<p>We keep account details and tokens while an account is connected. Uploaded media is deleted periodically after it has been published. Disconnecting an account removes its tokens.</p>
+
+<h2 id="data-deletion">Data deletion</h2>
+<p>To remove BCP Scheduler's access to an account, revoke it in that platform's settings:</p>
 <ul>
-  <li><b>Why we use it:</b> only to reply to your enquiry and to discuss a possible partnership with you. We rely on your consent, which you give when you tick the box on the form, and on the steps needed before entering into an agreement with you.</li>
-  <li><b>How it reaches us:</b> the form is processed by our host, Vercel, and delivered to our team by email through Resend, an email delivery service (<a href="https://resend.com/legal/privacy-policy" rel="noopener">Resend’s privacy policy</a>). The form also records how long it took to fill in, to filter out automated spam; it is not used to identify you.</li>
-  <li><b>How long we keep it:</b> enquiries are kept in our email for as long as we are discussing a partnership with you, and deleted within 24 months of our last contact unless we go on to work together. You can ask us to delete your enquiry sooner.</li>
-  <li>We do not sell your details, add you to a mailing list or share them with anyone outside our team, other than the service providers named above.</li>
+<li>Facebook and Instagram: Settings &amp; privacy → Settings → Apps and websites.</li>
+<li>Threads: Settings → Account → Website permissions.</li>
+<li>TikTok: Settings and privacy → Security → Apps and services permissions.</li>
+<li>YouTube / Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>LinkedIn: Settings → Data privacy → Permitted services.</li>
 </ul>
-<h3>Instagram messages</h3>
-<p>The website also invites you to message <a href="https://www.instagram.com/businesscarpentry/" rel="noopener">@businesscarpentry on Instagram</a>, for example to join the community or ask about partnerships. If you do, we receive the information you choose to send, such as your name, username and message, through Instagram. We use it only to reply to you and to follow up on what you asked about. Instagram handles these messages under <a href="https://privacycenter.instagram.com/policy" rel="noopener">Meta’s Privacy Policy</a>.</p>
+<p>To ask us to delete any data we hold, email <a href="mailto:businesscarpentrypodcast@gmail.com">businesscarpentrypodcast@gmail.com</a> with the subject "Data deletion". We will delete it within 30 days and confirm by email.</p>
 
-<h2 id="cookies">6. Cookies</h2>
-<p>The website itself does not set cookies or store anything on your device. Cookies or similar technologies may be set by YouTube, only after you press play on an episode. You can block or delete cookies in your browser settings at any time.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and its effective date.</p>
 
-<h2 id="links">7. Links to other sites</h2>
-<p>The website links to YouTube, Instagram, TikTok, Facebook and our partner’s website. Those sites have their own privacy policies, which apply when you visit them. We are not responsible for how they handle your information.</p>
-
-<h2 id="children">8. Children</h2>
-<p>The website is meant for a general audience of founders, business owners and creators. It is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
-
-<h2 id="transfers">9. Where data is processed</h2>
-<p>Vercel, Resend, Google and Meta may process information on servers outside Nigeria, including in the United States and the European Union. These providers apply their own safeguards for international transfers, described in their privacy policies.</p>
-
-<h2 id="rights">10. Your rights</h2>
-<p>Depending on where you live, including under the Nigeria Data Protection Act 2023 and, where it applies, the EU and UK GDPR, you may have the right to:</p>
-<ul>
-  <li>ask what personal information we hold about you, and get a copy;</li>
-  <li>ask us to correct or delete it;</li>
-  <li>object to or restrict how we use it;</li>
-  <li>withdraw consent where we rely on it.</li>
-</ul>
-<p>Because the website collects so little, most requests will concern enquiries or messages you have sent us. To make a request, contact us using the details below. If you are not satisfied with our response, you can complain to the Nigeria Data Protection Commission or to the data protection authority where you live.</p>
-
-<h2 id="changes">11. Changes to this policy</h2>
-<p>If we add new features or services, we will update this policy and change the “Last updated” date at the top. Please check back from time to time.</p>
-
-<h2 id="contact">12. Contact us</h2>
-<p>For privacy questions or requests, message <a href="https://www.instagram.com/businesscarpentry/" rel="noopener">@businesscarpentry on Instagram</a>.</p>
-
+<h2>Contact</h2>
+<p><a href="mailto:businesscarpentrypodcast@gmail.com">businesscarpentrypodcast@gmail.com</a></p>
 </main>
-<footer><div class="in">
-  <span>© 2026 Business Carpentry Podcast. Produced by Business Carpentry.</span>
-  <nav aria-label="Legal"><a href="/">Home</a><a href="/privacy" aria-current="page">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="https://www.instagram.com/businesscarpentry/" rel="noopener">Contact us on Instagram</a></nav>
-</div></footer>
-</body>
-</html>
+<footer>© 2026 Business Carpentry Podcast · <a href='/terms'>Terms of Service</a></footer>
+</body></html>
