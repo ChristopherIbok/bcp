@@ -91,10 +91,10 @@ html = f'''<!DOCTYPE html>
 <meta name="description" content="A video podcast about how real businesses are built. Each episode, host Esther Nicholas talks with one business owner about the money, the people, the mistakes and the lessons.">
 <meta property="og:title" content="Business Carpentry Podcast">
 <meta property="og:description" content="Honest conversations with people who built real businesses.">
-<meta property="og:image" content="https://business-carpentry-podcast.netlify.app/img/og.png">
+<meta property="og:image" content="https://businesscarpentry.vercel.app/img/og.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://business-carpentry-podcast.netlify.app/">
-<link rel="canonical" href="https://business-carpentry-podcast.netlify.app/">
+<meta property="og:url" content="https://businesscarpentry.vercel.app/">
+<link rel="canonical" href="https://businesscarpentry.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#6910E8">
 <link rel="icon" href="img/bcp-favicon.svg" type="image/svg+xml">
