@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Carpentry Podcast</title>
+<meta name="claude:search" content="Website for the Business Carpentry Podcast, hosted by Esther Nicholas, produced by Business Carpentry with NeedMo Consulting Services as official partner: practical, story-led business conversations for founders, small business owners and creators. Visitors can play Season 1 episodes in a YouTube player with a thumbnail playlist, read about the Season 1 theme Music Is Business and its guests, see on-set photos, meet the host, browse the six content pillars and six real Instagram posts, and find partnership details and links to YouTube, Instagram, TikTok and Facebook. A calm, purple, yellow and white podcast landing page set in Bricolage Grotesque and Sora, with a mobile menu and gentle fade-in reveals.">
+<meta name="theme-color" content="#6910e8">
+<link rel="canonical" href="https://businesscarpentry.vercel.app/">
+<meta name="description" content="Business Carpentry: building businesses that stand the test of time. Practical, story-led business conversations for founders, small business owners and creators. New episodes every Tuesday at 8pm WAT.">
+<meta property="og:title" content="Business Carpentry Podcast">
+<meta property="og:description" content="Building businesses that stand the test of time. Season 1: Music Is Business. Episode 1 with Progress Effiong is out now.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Business Carpentry Podcast">
+<meta property="og:url" content="https://businesscarpentry.vercel.app/">
+<meta property="og:image" content="https://businesscarpentry.vercel.app/assets/og.jpg">
+<meta name="twitter:image" content="https://businesscarpentry.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Business Carpentry Podcast: building businesses that stand the test of time. New episodes Tuesdays, 8pm WAT.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/mark-purple.svg">
+<link rel="alternate icon" type="image/png" href="assets/mark.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Sora:wght@300..700&display=swap" rel="stylesheet">
+<style>
+/* Backup copy of the brand font, used only if Google Fonts is unreachable */
+@font-face{font-family:"Bricolage Grotesque Local";src:url(assets/fonts/BricolageGrotesque-Variable.woff2) format("woff2-variations"),url(assets/fonts/BricolageGrotesque-Variable.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+:root{--display:"Bricolage Grotesque","Bricolage Grotesque Local",Sora,system-ui,sans-serif;color-scheme:light dark;
+--pur:#6910e8;--deep:#2a0868;--deeper:#1c0549;--yel:#fff200;--onyel:#000000;
+--bg:light-dark(#ffffff,#12052b);--ink:light-dark(#000000,#f4efff);--soft:light-dark(#45405a,#c3b4e3);--hd:light-dark(#6910e8,#ffffff);
+--panel:light-dark(#f4eefe,#1e0b40);--line:light-dark(#e2d6fb,#34195f);--acc:light-dark(#6910e8,#fff200)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Sora,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.02;margin:0 0 .4em;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(40px,5.6vw,68px)}
+h2{font-size:clamp(32px,4vw,48px)}
+h3{font-size:21px;font-weight:700;letter-spacing:-.01em}
+main>.band:not(.dk) h2{color:var(--hd)}
+main .card.y h2{color:#000}
+a{color:inherit}
+p{margin:0 0 1em;max-width:64ch}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,92px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.soft{color:var(--soft)}
+.dk{color:#fff}.dk .soft{color:#e3d4ff}
+.kick{font-weight:600;font-size:15px;margin-bottom:10px;display:inline-flex;gap:8px;align-items:center}
+.kick::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--yel)}
+.btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background-color .15s,color .15s,border-color .15s;font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:10px 18px;border-radius:999px;border:2px solid transparent;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;line-height:1.1}
+.btn svg{flex:none}
+.btn.y{background:var(--yel);color:var(--onyel)}.btn.y:hover{background:#fff}
+.btn.o{border-color:currentColor;background:transparent;color:inherit}.btn.o:hover{background:#ffffff22}
+.btn.p{background:var(--pur);color:#fff}.btn.p:hover{background:var(--deep)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 6px var(--deeper)}
+.skip{position:absolute;left:12px;top:-60px;z-index:9;background:var(--yel);color:var(--onyel);padding:10px 16px;border-radius:8px;font-weight:700}.skip:focus{top:10px}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:var(--pur);color:#fff;box-shadow:0 1px 0 #ffffff22}
+header .wrap{display:flex;align-items:center;gap:20px;padding:8px max(5vw,16px)}
+.logo{display:block;line-height:0;flex:none}
+.logo img{height:72px;width:auto;margin-block:-4px}
+nav{display:flex;gap:4px;margin-left:auto;align-items:center;justify-content:flex-end}
+.links{display:flex;gap:2px;align-items:center}
+nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+nav a:not(.btn):hover,nav a[aria-current=true]{background:#ffffff1f}
+.msoc,.menu-btn{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:1000px){.logo img{height:58px}nav a{padding:10px 9px}}
+/* phones and tablets: menu button opens a full-screen panel under the header */
+@media(max-width:860px){
+  nav{gap:10px}
+  .menu-btn{display:grid;place-content:center;gap:5px;width:48px;height:48px;border-radius:12px;border:2px solid #ffffff59;background:transparent;color:#fff;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background-color .15s,border-color .15s}
+  .menu-btn:hover{background:#ffffff1f}
+  .menu-btn:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+  .menu-btn i{display:block;width:22px;height:2.5px;border-radius:2px;background:currentColor;transition:transform .3s cubic-bezier(.3,.7,.2,1),opacity .2s}
+  header.open .menu-btn{background:var(--yel);border-color:var(--yel);color:#000}
+  header.open .menu-btn i:nth-of-type(1){transform:translateY(7.5px) rotate(45deg)}
+  header.open .menu-btn i:nth-of-type(2){opacity:0;transform:scaleX(.2)}
+  header.open .menu-btn i:nth-of-type(3){transform:translateY(-7.5px) rotate(-45deg)}
+  .links{position:absolute;top:100%;left:0;right:0;height:calc(100dvh - 100%);overflow-y:auto;overscroll-behavior:contain;flex-direction:column;align-items:stretch;gap:0;padding:12px max(5vw,16px) calc(28px + env(safe-area-inset-bottom,0px));background:var(--deeper);visibility:hidden;opacity:0;transform:translateY(-12px);transition:opacity .25s,transform .3s cubic-bezier(.2,.7,.2,1),visibility 0s .3s}
+  header.open .links{visibility:visible;opacity:1;transform:none;transition:opacity .25s,transform .3s cubic-bezier(.2,.7,.2,1),visibility 0s}
+  .links>a{font-family:var(--display);font-size:clamp(26px,7vw,34px);font-weight:700;letter-spacing:-.02em;padding:14px 4px;border-radius:0;border-bottom:1px solid #ffffff1f;display:flex;justify-content:space-between;align-items:center;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .35s cubic-bezier(.2,.7,.2,1)}
+  .links>a::after{content:"";width:12px;height:12px;border-top:2.5px solid var(--yel);border-right:2.5px solid var(--yel);transform:rotate(45deg);margin-right:6px}
+  .links>a:hover,.links>a[aria-current=true]{background:transparent;color:var(--yel)}
+  header.open .links>a{opacity:1;transform:none}
+  header.open .links>a:nth-child(2){transition-delay:.04s}header.open .links>a:nth-child(3){transition-delay:.08s}
+  header.open .links>a:nth-child(4){transition-delay:.12s}header.open .links>a:nth-child(5){transition-delay:.16s}
+  header.open .links>a:nth-child(6){transition-delay:.2s}
+  .msoc{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:28px}
+  .msoc a{border:1.5px solid #ffffff4d;border-radius:999px;padding:11px 16px;font-size:15px}
+  html.menu-open{overflow:hidden}
+}
+@media(max-width:360px){header .btn.y{padding:10px 14px}.logo img{height:50px}}
+@media(prefers-reduced-motion:reduce){.links,.links>a,.menu-btn i{transition:none!important}}
+
+/* hero */
+.hero{position:relative;isolation:isolate;background:var(--pur) url(assets/hero-studio.jpg) center 62%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,#6910e8f2 0%,#6910e8db 36%,#4a0cb099 66%,#2a086873 100%),linear-gradient(0deg,#2a086866,transparent 45%)}
+@media(max-width:900px){.hero::before{background:linear-gradient(180deg,#6910e8eb 0%,#6910e8d9 55%,#2a0868cc 100%)}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,64px);align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.lede{font-size:clamp(16.5px,1.5vw,19px);color:#f0e8ff;margin-bottom:26px}
+.prod{margin-top:22px;font-size:14px;color:#e3d4ff}
+.ep-card{display:block;text-decoration:none;color:#fff;background:var(--deep);border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px #0c0230}
+.ep-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.ep-card div{padding:16px 20px 20px}
+.ep-card b{display:block;font-family:var(--display);font-size:clamp(20px,2vw,24px);line-height:1.15;letter-spacing:-.01em;margin-top:4px}
+.ep-card small{font-size:14px;color:#cdb8f5}
+
+/* facts */
+.facts{background:var(--yel);color:var(--onyel)}
+.facts .band{padding-block:26px}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px 32px}
+.facts b{display:block;font-family:var(--display);font-size:clamp(24px,2.6vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+
+
+/* pillars */
+.pillars{background:var(--deep)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:28px}
+.pill{background:#ffffff10;border:1px solid #ffffff1f;border-radius:18px;padding:22px}
+.pill h3{color:var(--yel);margin-bottom:6px}
+.pill p{margin:0;color:#e3d4ff}
+.pill p.q{margin-top:10px;font-size:14.5px;font-style:italic;color:#fff}
+
+.formats{display:grid;gap:12px}
+.formats article{border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.formats h3{margin-bottom:4px}
+.formats p{margin:0;font-size:15px;color:var(--soft)}
+.formats span{font-size:13.5px;font-weight:700;color:var(--acc);font-variant-numeric:tabular-nums}
+
+/* watch */
+.watch{background:var(--deeper)}
+.wgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,3vw,36px);align-items:start;margin-top:22px}
+@media(max-width:940px){.wgrid{grid-template-columns:minmax(0,1fr)}}
+.player{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 30px 70px -30px #000}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.poster{position:absolute;inset:0;display:block;color:#fff;text-decoration:none;cursor:pointer;border:0;padding:0;background:#000;width:100%;font:inherit}
+.poster img{width:100%;height:100%;object-fit:cover;transition:transform .4s,filter .2s}
+.poster:hover img{transform:scale(1.02);filter:brightness(.88)}
+.play{position:absolute;left:50%;top:50%;width:clamp(64px,9vw,92px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:var(--yel);color:#000;display:grid;place-items:center;box-shadow:0 10px 30px #0008;transition:scale .15s}
+.poster:hover .play,.poster:focus-visible .play{scale:1.08}
+.play svg{width:42%;height:42%;margin-left:6%}
+.ptag{position:absolute;left:14px;bottom:14px;background:#000c;color:#fff;font-size:13.5px;font-weight:700;padding:6px 12px;border-radius:999px;display:inline-flex;gap:8px;align-items:center}
+@media(max-width:480px){.ptag{font-size:12px;left:10px;bottom:10px;padding:5px 10px}}
+.ptag i{width:8px;height:8px;border-radius:50%;background:#ff3131;font-style:normal}
+.now{margin-top:16px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;justify-content:space-between}
+.now small{display:block;color:var(--yel);font-weight:700;font-size:13.5px}
+.now h3{font-size:clamp(22px,2.4vw,30px);margin:2px 0 0;color:#fff;font-weight:800}
+.now p{margin:4px 0 0;color:#d9c8fb;font-size:15px}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plist button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,148px) minmax(0,1fr);gap:12px;align-items:center;width:100%;padding:8px;border-radius:14px;color:#fff;transition:background-color .15s}
+.plist button:hover{background:#ffffff14}
+.plist button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.plist button[aria-current=true]{background:#ffffff1f;box-shadow:inset 3px 0 0 var(--yel)}
+.plist img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:9px}
+.plist b{display:block;font-family:var(--display);font-size:17px;line-height:1.15}
+.plist small{display:block;font-size:13px;color:#d9c8fb;margin-top:3px}
+.plist em{display:inline-block;font-style:normal;font-size:12px;font-weight:700;background:var(--yel);color:#000;padding:1px 8px;border-radius:999px;margin-bottom:4px}
+.plist em.soon{background:#ffffff26;color:#fff}
+.phead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:#fff;margin:0 0 8px}
+.phead b{font-family:var(--display);font-size:19px}
+.phead span{font-size:13.5px;color:#d9c8fb}
+@media(prefers-reduced-motion:reduce){.poster img,.play{transition:none}}
+
+/* on set: full-bleed photo strip */
+.onset{background:var(--deeper);color:#fff;padding:clamp(28px,4vw,48px) 0}
+.onset .lab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto 18px}
+.onset .lab b{font-family:var(--display);font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.02em}
+.onset .lab span{color:#d9c8fb;font-size:15px}
+.film{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,16px) 6px;margin:0;list-style:none;scrollbar-width:thin}
+.film li{scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:#2a0868}
+.film img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.film li:hover img{transform:scale(1.04)}
+.film figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 12px;background:linear-gradient(transparent,#0c0230e6);font-size:14px;line-height:1.35}
+.film figcaption b{display:block;font-family:var(--display);font-size:17px}
+.film figcaption i{font-style:normal;color:var(--yel);font-weight:700;font-size:12.5px}
+.film figure{margin:0;height:100%}
+@media(prefers-reduced-motion:reduce){.film img{transition:none}}
+.card.y .join-pic{margin:22px 0 0;border-radius:16px;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:30% 40%}
+
+/* season */
+.season{background:var(--bg)}
+main>.season h2.theme{color:var(--ink)}
+.theme{font-family:var(--display);font-weight:800;font-size:clamp(52px,9vw,120px);line-height:.9;letter-spacing:-.035em;margin:0 0 .25em;color:#fff}
+.theme em{font-style:normal;color:var(--acc)}
+.season .sub{font-size:clamp(17px,1.6vw,21px);color:var(--soft);max-width:46ch}
+.motto{display:inline-block;background:var(--yel);color:#000;font-weight:700;padding:8px 14px;border-radius:10px;margin:6px 0 0}
+.more-h{color:var(--ink);margin:clamp(28px,4vw,40px) 0 12px}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,268px),1fr));gap:0 16px;margin:0;padding:0;list-style:none}
+.more li{border-top:1px solid var(--line);padding:12px 0 14px}
+.more b{display:block;font-family:var(--display);font-size:19px;color:var(--ink);line-height:1.2}
+.more small{font-size:13.5px;color:var(--soft)}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+
+/* host */
+.host{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:820px){.host{grid-template-columns:minmax(0,1fr)}.host img{max-width:420px}}
+.host img{border-radius:22px;width:100%;aspect-ratio:4/5;object-fit:cover}
+.host .big{font-family:var(--display);font-weight:700;font-size:clamp(22px,2.4vw,30px);line-height:1.2;letter-spacing:-.01em;color:var(--ink)}
+.social{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+
+/* What's Happening on Instagram */
+.ig{background:var(--panel)}
+.ig-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px}
+.ig-top h2{font-size:clamp(34px,4.8vw,60px);line-height:1;margin:0}
+.ig-card{margin-top:clamp(24px,3vw,40px);background:var(--bg);border:1px solid var(--line);border-radius:26px;padding:clamp(18px,3vw,36px);box-shadow:0 24px 60px -36px #2a086880}
+.ig-prof{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"av head" "av bio";column-gap:clamp(16px,3vw,40px);align-items:center}
+.ig-av{grid-area:av}.ig-head{grid-area:head;align-self:end}.ig-bio{grid-area:bio;align-self:start}
+@media(max-width:600px){.ig-prof{grid-template-areas:"av head" "bio bio";row-gap:14px}.ig-av{width:76px}.ig-name{margin-top:6px}}
+.ig-av{width:clamp(84px,11vw,140px);aspect-ratio:1;border-radius:50%;padding:4px;background:conic-gradient(from 210deg,var(--yel),var(--pur),#b48cff,var(--yel))}
+.ig-av span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--yel);border:4px solid var(--bg)}
+.ig-av img{width:52%;height:auto}
+.ig-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.ig-handle{font-family:var(--display);font-weight:700;font-size:clamp(20px,2.2vw,26px);display:inline-flex;align-items:center;gap:6px}
+.ig-name{font-weight:700;margin:10px 0 2px}
+.ig-bio{margin:0;color:var(--soft);max-width:60ch}
+.ig-bio a{color:var(--acc);font-weight:600;overflow-wrap:anywhere}
+.ig-grid{list-style:none;margin:clamp(20px,2.6vw,30px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(4px,1.2vw,14px)}
+.ig-grid li[hidden]{display:none}
+@media(min-width:900px){.ig-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.ig-grid .cap{font-size:12.5px;padding:30px 10px 10px}}
+.ig-grid a{position:relative;display:block;border-radius:clamp(6px,1vw,14px);overflow:hidden;background:var(--panel);color:#fff;text-decoration:none}
+.ig-grid img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .35s ease}
+.ig-grid a:hover img,.ig-grid a:focus-visible img{transform:scale(1.04)}
+.ig-grid a:focus-visible{outline:3px solid var(--pur);outline-offset:3px}
+.ig-grid .cap{position:absolute;inset:auto 0 0;padding:40px 14px 12px;background:linear-gradient(transparent,#0d0322e6);font-size:14px;font-weight:600;line-height:1.3;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.ig-grid .cap b{display:block;font-family:var(--display);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--yel);margin-bottom:3px}
+.ig-grid a:hover .cap,.ig-grid a:focus-visible .cap{opacity:1;transform:none}
+.ig-grid .multi{position:absolute;top:8px;right:8px;width:22px;height:22px;filter:drop-shadow(0 1px 2px #0008)}
+@media(hover:none){.ig-grid .cap{display:none}}
+@media(prefers-reduced-motion:reduce){.ig-grid img,.ig-grid .cap{transition:none}}
+/* swipe controls for carousels (added by script when a row overflows) */
+.cctl{display:flex;align-items:center;gap:14px;margin-top:16px}
+.cctl[hidden]{display:none}
+.onset .cctl{padding:0 max(5vw,16px);max-width:1240px;margin-inline:auto}
+.cbtn{flex:none;width:46px;height:46px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background-color .15s,opacity .15s}
+.cbtn:hover:not(:disabled){background:#ffffff1f}
+.cbtn:disabled{opacity:.3;cursor:default}
+.cbtn:focus-visible,.cdots button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.cdots{flex:1;display:flex;justify-content:center;gap:8px}
+.cdots button{all:unset;position:relative;cursor:pointer;width:8px;height:8px;border-radius:9px;background:currentColor;opacity:.35;transition:width .25s,opacity .25s,background-color .25s}
+.cdots button::after{content:"";position:absolute;inset:-18px -4px}
+.cdots button[aria-current=true]{width:26px;opacity:1;background:var(--yel)}
+@media(prefers-reduced-motion:reduce){.cdots button{transition:none}}
+
+
+/* reveal effect: a gentle fade in when scrolled into view, fade out when scrolled away (never with reduced motion) */
+.rv-on .rv{opacity:0;transform:translate3d(0,18px,0);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rd,0s)}
+.rv-on .rv.above{transform:translate3d(0,-18px,0)}
+.rv-on .rv.words{transform:none}
+.rv-on .rv.in{opacity:1;transform:none}
+.rv-on .rv:not(.in){transition-duration:.5s;transition-delay:0s}
+.rv-on main{overflow-x:clip}
+.rv-on .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.rv-on .hero h1 .w>span{display:inline-block;transform:translate3d(0,110%,0);transition:transform .9s cubic-bezier(.2,.75,.15,1) var(--wd,0s)}
+.rv-on .hero h1.in .w>span{transform:none}
+.rv-on .hero h1:not(.in) .w>span{transition-duration:.45s;transition-delay:0s}
+@media print{.rv-on .rv,.rv-on .hero h1 .w>span{opacity:1!important;transform:none!important}}
+
+/* phones: bigger, full-width buttons and swipeable rows */
+.btn{justify-content:center;text-align:center}
+@media(max-width:600px){
+  .btns{display:grid;grid-template-columns:minmax(0,1fr)}
+  .btns .btn,#nowLink,.ig-foot .btn,.ig-row .btn{width:100%;min-height:52px;font-size:16px}
+  .ig-row{display:grid;gap:10px}
+  .ig-foot{display:grid}
+  .film::-webkit-scrollbar{display:none}
+  footer li>a{display:inline-block;padding-block:11px}
+  .film{grid-auto-columns:76%;scroll-padding-inline:max(5vw,16px);scrollbar-width:none}
+}
+
+.ig-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px;margin-top:20px}
+.ig-foot p{margin:0;color:var(--soft);font-size:14.5px}
+@media(prefers-reduced-motion:reduce){.strip img{transition:none}}
+
+/* join */
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:860px){.join{grid-template-columns:minmax(0,1fr)}}
+.card{border-radius:22px;padding:clamp(24px,3vw,40px)}
+.card.y{background:var(--yel);color:var(--onyel)}
+.card.w{background:var(--panel)}
+.card h2{font-size:clamp(28px,3.4vw,42px)}
+.word{display:inline-block;font-family:var(--display);font-weight:800;background:var(--onyel);color:var(--yel);padding:2px 12px;border-radius:8px;letter-spacing:.02em}
+.tiers{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:10px}
+.tiers li{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;border-left:4px solid var(--pur);padding-left:12px}
+.tiers b{font-size:16px}
+.tiers span{font-size:14.5px;color:var(--soft)}
+
+footer.site{background:var(--deeper);color:#fff}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:28px 56px;justify-content:space-between;align-items:flex-start}
+footer.site .brand img{width:170px;height:auto}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer.site a{text-decoration:none}
+footer.site a:hover{text-decoration:underline;text-decoration-color:var(--yel)}
+footer.site .wrap.fine{display:block;font-size:13.5px;margin-top:28px;border-top:1px solid #ffffff22;padding-top:18px;color:#cdb8f5}
+footer.site .fine p{max-width:none;margin:0 0 4px}
+footer.site .fine .legal a{color:#fff;display:inline-block;padding:6px 0}
+footer.site .fine .legal{margin:4px 0 8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#watch">Skip to the episodes</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="assets/logo-white.svg" width="470" height="188" alt="Business Carpentry Podcast home" translate="no" fetchpriority="high"></a>
+    <nav aria-label="Main">
+      <div class="links" id="mnav">
+        <a href="#watch">Watch</a>
+        <a href="#season">Season 1</a>
+        <a href="#host">Host</a>
+        <a href="#pillars">The show</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#join">Partner</a>
+        <div class="msoc" aria-label="Follow us">
+          <a href="https://www.youtube.com/@businesscarpentry" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/businesscarpentry/" rel="noopener">Instagram</a>
+          <a href="https://www.tiktok.com/@businesscarpentry" rel="noopener">TikTok</a>
+          <a href="https://www.facebook.com/businesscarpentry" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <a class="btn y" data-link="youtube" href="https://www.youtube.com/@businesscarpentry" rel="noopener">Subscribe</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav"><span class="sr">Menu</span><i></i><i></i><i></i></button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero band dk" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <h1 id="h1">Building businesses that stand the test of time.</h1>
+      <p class="lede">A business is built. Business Carpentry is a practical, story-led podcast for founders, small business owners and creators, using the craft of carpentry to make business lessons stick: plan it, build it on strong foundations, fix what’s weak and finish it well.</p>
+      <div class="btns" id="listen">
+        <a class="btn y" data-link="youtube" href="https://www.youtube.com/@businesscarpentry" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch on YouTube</a>
+        <a class="btn o" href="#season">Season 1: Music Is Business</a>
+      </div>
+      <p class="prod">Official partner: <a href="https://needmoconsult.com" rel="noopener"><span translate="no">NEEDMO CONSULTING SERVICES</span></a></p>
+    </div>
+    <a class="ep-card" href="#watch" data-play="0" aria-label="Episode 1: Progress Effiong, How to sell your language">
+      <img src="assets/episodes/s1-progress-effiong-ibibio-money.jpg" width="960" height="540" alt="Episode 1, Season 1 thumbnail: Progress Effiong, Ibibio equals money" fetchpriority="high">
+      <div>
+        <small>Season 1 · Episode 1 · Out now</small>
+        <b>How to sell your language: Progress Effiong on turning Ibibio gospel music into millions</b>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="facts" aria-label="The show at a glance">
+  <div class="band">
+    <div class="wrap">
+      <div><b>Tuesdays, 8pm</b>New episodes every Tuesday at 8pm WAT through December</div>
+      <div><b>45–50 minutes</b>One clear build per episode</div>
+      <div><b>YouTube first</b>Full episodes on YouTube, clips on Instagram, TikTok and Facebook</div>
+      <div><b>Six pillars</b>From the blueprint to the finishing touches</div>
+    </div>
+  </div>
+</section>
+
+<section class="band watch dk" id="watch" aria-labelledby="h-watch">
+  <div class="wrap">
+    <div class="kick">Watch · Season 1</div>
+    <h2 id="h-watch" style="color:#fff">Pull up a chair</h2>
+    <div class="wgrid">
+      <div>
+        <div class="player" id="player"></div>
+        <div class="now">
+          <div><small id="nowTag"></small><h3 id="nowTitle"></h3><p id="nowSub"></p></div>
+          <a class="btn y" id="nowLink" href="https://www.youtube.com/@businesscarpentry" rel="noopener">Open on YouTube</a>
+        </div>
+      </div>
+      <div>
+        <div class="phead"><b>Season 1 episodes</b><span>Tuesdays · 8pm WAT</span></div>
+        <ul class="plist" id="plist"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band season" id="season" aria-labelledby="h-sea">
+  <div class="wrap">
+    <div class="kick">Season 1 · The Akwa Ibom Workshop</div>
+    <h2 id="h-sea" class="theme">Music is <em>business.</em></h2>
+    <p class="sub">How Uyo creatives turn sound into money, fame into structure and songs into companies.</p>
+    <p class="motto">Take what is local, make it excellent, scale it global.</p>
+    <h3 class="more-h">Also in Season 1</h3>
+    <ul class="more" id="more"></ul>
+    <p class="note">New episodes every Tuesday at 8pm WAT. Follow <a href="https://www.youtube.com/@businesscarpentry" rel="noopener">@businesscarpentry</a> so you don’t miss a build.</p>
+  </div>
+</section>
+
+<section class="onset" aria-labelledby="h-onset">
+  <div class="lab"><b id="h-onset">Inside the workshop</b><span>On set with Season 1’s builders</span></div>
+  <ul class="film" data-carousel aria-label="On-set photos">
+    <li><figure><img src="assets/photos/esther-on-set.jpg" width="560" height="752" alt="Host Esther Nicholas mid-conversation on the Business Carpentry set" loading="lazy"><figcaption><i>Host</i><b>Esther Nicholas</b>Asking the questions that get to how the business really works</figcaption></figure></li>
+    <li><figure><img src="assets/photos/progress-effiong.jpg" width="560" height="700" alt="Portrait of Progress Effiong in a black denim jacket" loading="lazy"><figcaption><i>Episode 1</i><b>Progress Effiong</b>How to sell your language</figcaption></figure></li>
+    <li><figure><img src="assets/photos/emmanuel-nwosulor-on-set.jpg" width="560" height="624" alt="Amb. Emmanuel Nwosulor smiling in the guest chair on set" loading="lazy"><figcaption><i>Episode 2</i><b>Amb. Emmanuel Nwosulor</b>6 businesses, one man</figcaption></figure></li>
+    <li><figure><img src="assets/photos/emem-sampson-studio.jpg" width="640" height="800" alt="Emem Sampson smiling, arms folded, in her Chef Geecee chef’s jacket" loading="lazy"><figcaption><i>Episode 3 · Tuesday</i><b>Emem Sampson</b>Afang goes viral</figcaption></figure></li>
+    <li><figure><img src="assets/photos/esther-studio-chair.jpg" width="560" height="717" alt="Esther Nicholas laughing in the host chair between takes" loading="lazy"><figcaption><i>Behind the scenes</i><b>Between takes</b>Recording Season 1: Music Is Business</figcaption></figure></li>
+  </ul>
+</section>
+
+<section class="band" id="host" aria-labelledby="h-host">
+  <div class="wrap host">
+    <img src="assets/episodes/studio-esther-nicholas.jpg" width="577" height="721" alt="Esther Nicholas in a yellow blazer at the microphone in the Business Carpentry studio" loading="lazy">
+    <div>
+      <div class="kick">Your host</div>
+      <h2 id="h-host">Esther Nicholas</h2>
+      <p class="big">Learning business with a sharp, honest friend, not sitting through a seminar.</p>
+      <p>Esther sits down with the founders and creatives building businesses in Akwa Ibom and beyond, and asks the questions that get to how the business really works: the decisions, the systems, the mistakes and the money.</p>
+      <p class="soft">Uncomfortable questions. Honest opinions. Real business.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band pillars dk" id="pillars" aria-labelledby="h-pil">
+  <div class="wrap">
+    <h2 id="h-pil">Six pillars, one build</h2>
+    <p class="soft">Every episode has a place. Six recurring pillars organise the show and give every topic a clear home.</p>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<section class="band ig" id="instagram" aria-labelledby="h-ig">
+  <div class="wrap">
+    <div class="ig-top">
+      <div><div class="kick">Instagram · @businesscarpentry</div><h2 id="h-ig">What’s Happening on Instagram</h2></div>
+      <p class="soft" style="margin:0;max-width:44ch">Guest reveals, recording days and quick business lessons, straight from our feed.</p>
+    </div>
+    <div class="ig-card">
+      <div class="ig-prof">
+        <div class="ig-av"><span><img src="assets/mark-purple.svg" width="80" height="80" alt=""></span></div>
+        <div class="ig-head">
+          <div class="ig-row">
+            <span class="ig-handle"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>businesscarpentry</span>
+            <a class="btn p" data-link="instagram" href="https://www.instagram.com/businesscarpentry/" rel="noopener">Follow on Instagram</a>
+          </div>
+          <p class="ig-name">Business Carpentry Podcast</p>
+        </div>
+        <p class="ig-bio">Building businesses that stand the test of time. Season 1, <i>Music is business</i>: new episodes every Tuesday, 8pm WAT, through December. <a href="https://www.youtube.com/@businesscarpentry" rel="noopener">youtube.com/@businesscarpentry</a></p>
+      </div>
+      <ul class="ig-grid" id="igGrid"></ul>
+      <div class="ig-foot"><p>Tap any post to see it, and the rest of the feed, on Instagram.</p><a class="btn o" style="color:var(--ink)" href="https://www.instagram.com/businesscarpentry/" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>See more on Instagram</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="join" aria-labelledby="h-join">
+  <div class="wrap join">
+    <div class="card y">
+      <h2 id="h-join">Join the builders</h2>
+      <p>The Business Carpentry community is for founders building it right. Send us the word <span class="word">BUILD</span> on Instagram and we’ll reply with the details.</p>
+      <div class="btns"><a class="btn p" data-link="instagram" href="https://www.instagram.com/businesscarpentry/" rel="noopener">Message @businesscarpentry</a></div>
+      <img class="join-pic" src="assets/photos/studio-wide.jpg" width="960" height="541" alt="The Business Carpentry studio: Esther Nicholas at the microphone in front of the show’s logo wall" loading="lazy">
+    </div>
+    <div class="card w">
+      <h2>Partner with the show</h2>
+      <p class="soft">Partners help the show look and sound premium, and get credited on air, on screen and in every description. Our official partner is <a href="https://needmoconsult.com" rel="noopener"><span translate="no">NEEDMO CONSULTING SERVICES</span></a>.</p>
+      <ul class="tiers">
+        <li><b>Official Partner</b><span>Cash and in-kind support, exclusive in your category, with your logo in the outro and descriptions</span></li>
+        <li><b>Presenting Partner</b><span>Your name on a segment or season, such as “The Toolbox, powered by…”</span></li>
+        <li><b>Supporting Partner</b><span>Occasional in-kind support with an episode credit and a social media tag</span></li>
+      </ul>
+      <div class="btns"><a class="btn p" href="/partner">Become a partner</a><a class="btn o" data-link="instagram" href="https://www.instagram.com/businesscarpentry/" rel="noopener">Or message us on Instagram</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site band">
+  <div class="wrap">
+    <div class="brand">
+      <a href="#top"><img src="assets/logo-stacked-yellow.svg" width="344" height="344" alt="Business Carpentry Podcast" translate="no"></a>
+    </div>
+    <ul aria-label="Follow">
+      <li><b>Connect with us</b></li>
+      <li id="footLinks"><a data-link="instagram" href="https://www.instagram.com/businesscarpentry/" rel="noopener">Instagram</a></li>
+    </ul>
+    <ul aria-label="The show">
+      <li><b>The show</b></li>
+      <li><a href="#season">Season 1</a></li>
+      <li><a href="#host">Host</a></li>
+      <li><a href="#pillars">Six pillars</a></li>
+      <li><a href="#instagram">Instagram</a></li>
+      <li><a href="/partner">Partner with us</a></li>
+    </ul>
+    <ul aria-label="Official partner">
+      <li><b>Official partner</b></li>
+      <li><span translate="no">NEEDMO CONSULTING SERVICES</span></li>
+      <li><a href="https://needmoconsult.com" rel="noopener">needmoconsult.com</a></li>
+      <li><a href="https://instagram.com/needmoconsult" rel="noopener">@needmoconsult</a></li>
+      <li>hello@needmoconsult.com</li>
+    </ul>
+  </div>
+  <div class="wrap fine">
+    <p>Business and financial discussions on Business Carpentry are educational, not professional advice.</p>
+    <p class="legal"><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a></p>
+    <p>© 2026 <span translate="no">Business Carpentry Podcast</span>. Produced by <span translate="no">Business Carpentry</span>. Official partner: <span translate="no">NEEDMO CONSULTING SERVICES</span>.</p>
+  </div>
+</footer>
+
+<script>
+{
+/* Official profile links: @businesscarpentry on YouTube, Instagram, TikTok and
+   Facebook, as listed on the brand's "Connect with us" artwork. Paste in any
+   others and their links appear automatically. Leave a link empty to hide it. */
+const LINKS={
+  youtube:'https://www.youtube.com/@businesscarpentry',
+  spotify:'',
+  apple:'',
+  instagram:'https://www.instagram.com/businesscarpentry/',
+  tiktok:'https://www.tiktok.com/@businesscarpentry',
+  facebook:'https://www.facebook.com/businesscarpentry',
+  linkedin:'',
+  x:''
+};
+const NAMES={youtube:'YouTube',spotify:'Spotify',apple:'Apple Podcasts',instagram:'Instagram',tiktok:'TikTok',linkedin:'LinkedIn',facebook:'Facebook',x:'X'};
+
+const PILLARS=[
+ ['The Blueprint','Business planning, vision, strategy and business models.','What are we building, and what is the plan?'],
+ ['The Foundation','Mindset, systems, legal structure, finance and operations.','What must be strong before we can build higher?'],
+ ['The Toolbox','Marketing, sales, branding, AI, technology and productivity.','What tools and skills do we need to do the job properly?'],
+ ['The Workshop','Founder interviews, expert conversations and real execution.','How do we make the business work in practice?'],
+ ['Repairs & Renovations','Failures, case studies, turnarounds and problem-solving.','What is broken, why, and what can we do about it?'],
+ ['Finishing Touches','Customer experience, scaling, leadership and long-term growth.','How do we make the business more credible, memorable and valuable?']
+];
+/* Season 1 episodes with thumbnails. Paste each episode's YouTube video ID into
+   yt (the part after watch?v= in its link) and it plays in the player.
+   ep: episode number. soon: release date, until it is out (then delete soon). */
+const EPS=[
+ {guest:'Progress Effiong',role:'Gospel artiste and language IP entrepreneur',title:'Ibibio = money',full:'How to sell your language',img:'s1-progress-effiong-ibibio-money.jpg',ep:1,yt:'xMqmva4NfWM'},
+ {guest:'Amb. Emmanuel Nwosulor',role:'Group Managing Director, LEIL Group',title:'6 businesses, one man',full:'Six businesses built to power commerce in Uyo',img:'s1-emmanuel-nwosulor-6-businesses.jpg',ep:2,yt:'ueBZzeAKEHk'},
+ {guest:'Emem Sampson',role:'Founder, Geecee Homefood and Chef A Teen Academy',title:'Afang goes viral',full:'The food business feeding Uyo’s celebrities',img:'s1-emem-sampson-afang-goes-viral.jpg',ep:3,soon:'Tuesday 15 December, 8pm WAT',yt:''},
+ {guest:'Bobby Friga',role:'CEO, Ameyaiya Group · Chairman, FOGMMON Akwa Ibom',title:'I own a group, not a label',full:'From one hit to a holding company',img:'s1-bobby-friga-group-not-label.jpg',yt:''}
+];
+/* The rest of the Season 1 lineup, from the Season 1 plan */
+const MORE=[
+ ['Godfada Uko','Founder, I Believe in Etinan · CEO, Rhythm Affairs'],
+ ['El Mafrex','Founder, 316 Muzik Factory, Edinburgh · MOBO nominee'],
+ ['Mista Xto','CEO, South Central Records'],
+ ['Pasto Goody Goody','Dancehall and reggae artiste'],
+ ['Chris Vic','Gospel minister and studio owner'],
+ ['Dr. Pokey','Head of Education, HearandPlay']
+];/* What's Happening on Instagram: real post designs from the brand's Figma. [image, tag, caption, filter, carousel] */
+const IG=[
+ ['instagram/recording-how-to-export-soup.jpg','Recording day','How to Export Soup, with guest Emem Sampson','guest'],
+ ['instagram/meet-our-guests-season1.jpg','Season 1','Meet our guests: Godfada Uko, Progress Effiong, Emem Sampson and Amb. Emmanuel','guest'],
+ ['bc101/day01.jpg','Business Carpentry 101 · Day 01','Measure twice. Launch once.','bc101',1],
+ ['instagram/meet-guest-progress.jpg','Meet our guest','From choir at 10 to global praise: Progress Effiong, our maiden guest','guest'],
+ ['episodes/host-esther-nicholas.jpg','Unveiling our host','Esther Nicholas','show'],
+ ['instagram/tagline.jpg','Business Carpentry Podcast','Building businesses that stand the test of time.','show'],
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+$('pgrid').innerHTML=PILLARS.map(([t,d,q])=>`<article class="pill"><h3>${t}</h3><p>${d}</p><p class="q">${q}</p></article>`).join('');
+$('more').innerHTML=MORE.map(([n,r])=>`<li><b>${esc(n)}</b><small>${esc(r)}</small></li>`).join('');
+/* Swipe controls: arrows and dots for any row that overflows (on-set photos; guest cards on phones) */
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const ARW=d=>`<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+document.querySelectorAll('[data-carousel]').forEach(ul=>{
+  const items=[...ul.children],name=ul.getAttribute('aria-label')||'slides';
+  const bar=document.createElement('div');bar.className='cctl';bar.hidden=true;
+  bar.innerHTML=`<button class="cbtn" type="button" aria-label="Previous">${ARW('M15 5l-7 7 7 7')}</button><div class="cdots" role="group" aria-label="${name}">${items.map((_,i)=>`<button type="button" aria-label="Show ${i+1} of ${items.length}"></button>`).join('')}</div><button class="cbtn" type="button" aria-label="Next">${ARW('M9 5l7 7-7 7')}</button>`;
+  ul.after(bar);
+  const [prev,dots,next]=bar.children,db=[...dots.children];
+  const pos=i=>items[i].offsetLeft-items[0].offsetLeft;
+  let raw=0;
+  const go=i=>{i=Math.max(0,Math.min(items.length-1,i));ul.scrollTo({left:pos(i),behavior:reduce.matches?'auto':'smooth'})};
+  const upd=()=>{
+    const over=ul.scrollWidth>ul.clientWidth+4;bar.hidden=!over;if(!over)return;
+    const x=ul.scrollLeft,end=x+ul.clientWidth>=ul.scrollWidth-4;
+    raw=items.reduce((b,_,i)=>Math.abs(pos(i)-x)<Math.abs(pos(b)-x)?i:b,0);
+    const cur=end?items.length-1:raw;
+    db.forEach((b,j)=>b.setAttribute('aria-current',j===cur));
+    prev.disabled=x<=4;next.disabled=end;
+  };
+  let t=0;ul.addEventListener('scroll',()=>{cancelAnimationFrame(t);t=requestAnimationFrame(upd)},{passive:true});
+  addEventListener('resize',upd);
+  prev.onclick=()=>go(raw-1);next.onclick=()=>go(raw+1);
+  dots.onclick=e=>{const i=db.indexOf(e.target);if(i>=0)go(i)};
+  upd();
+});
+}
+
+/* Instagram grid */
+{
+const MULTI='<svg class="multi" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2.5" fill="#fff"/><path d="M4 7v11.5A2.5 2.5 0 0 0 6.5 21H17" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>';
+$('igGrid').innerHTML=IG.map(([img,tag,cap,f,multi])=>`<li data-f="${f}"><a href="${esc(LINKS.instagram)}" rel="noopener" aria-label="${esc(tag)}: ${esc(cap)}${multi?' (carousel)':''}. Opens Instagram"><img src="assets/${img}" width="640" height="800" alt="" loading="lazy">${multi?MULTI:''}<span class="cap"><b>${esc(tag)}</b>${esc(cap)}</span></a></li>`).join('');
+
+}
+
+/* Watch / listen buttons for the episode, and footer links, from LINKS */
+$('footLinks').outerHTML=['youtube','instagram','tiktok','facebook','spotify','apple','linkedin','x'].filter(k=>LINKS[k]).map(k=>`<li><a href="${esc(LINKS[k])}" rel="noopener">${NAMES[k]}</a></li>`).join('');
+/* ---------- Player ----------
+   With a video ID, the episode plays right here (YouTube's privacy-enhanced
+   player loads only after a click). Where embedding isn't allowed, such as
+   inside a preview frame, the play button opens the video on YouTube instead.
+   Without an ID it links to the channel. */
+const CHANNEL=LINKS.youtube||'https://www.youtube.com/@businesscarpentry';
+let framed=true;try{framed=window.self!==window.top}catch(e){}
+const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8v16.4L20 12z" fill="currentColor"/></svg>';
+const watchUrl=e=>e.yt?'https://www.youtube.com/watch?v='+encodeURIComponent(e.yt):CHANNEL;
+let cur=0;
+function show(i){
+  cur=i;const e=EPS[i];
+  const canEmbed=e.yt&&!framed;
+  const tag=e.yt?(canEmbed?'Play episode':'Watch on YouTube'):e.soon?'Premieres '+e.soon:'Find it on our YouTube channel';
+  $('player').innerHTML=`<${canEmbed?'button type="button"':'a href="'+esc(watchUrl(e))+'" rel="noopener"'} class="poster" id="poster" aria-label="${esc(tag)}: ${esc(e.guest)}, ${esc(e.full)}"><img src="assets/episodes/${e.img}" width="960" height="540" alt=""><span class="play">${PLAY}</span><span class="ptag">${e.yt?'<i></i>':''}${esc(tag)}</span></${canEmbed?'button':'a'}>`;
+  $('nowTag').textContent=e.ep?`Season 1 · Episode ${e.ep}${e.soon?' · '+e.soon:''}`:'Season 1';
+  $('nowTitle').textContent=e.full;
+  $('nowSub').textContent=`${e.guest} · ${e.role}`;
+  $('nowLink').href=watchUrl(e);
+  $('nowLink').textContent=e.yt?'Open on YouTube':'Visit the YouTube channel';
+  document.querySelectorAll('.plist button').forEach((b,j)=>b.setAttribute('aria-current',j===i));
+  if(canEmbed)$('poster').addEventListener('click',()=>embed(e));
+}
+function embed(e){
+  const f=document.createElement('iframe');
+  f.src=`https://www.youtube-nocookie.com/embed/${encodeURIComponent(e.yt)}?autoplay=1&rel=0&modestbranding=1`;
+  f.title=`${e.guest}: ${e.full}`;
+  f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+  $('player').replaceChildren(f);
+}
+/* If the host page forbids frames, fall back to a link to YouTube */
+document.addEventListener('securitypolicyviolation',ev=>{
+  if(/youtube/.test(ev.blockedURI||'')){framed=true;show(cur)}
+});
+$('plist').innerHTML=EPS.map((e,i)=>`<li><button type="button" data-i="${i}"><img src="assets/episodes/${e.img}" width="960" height="540" alt="" loading="lazy"><span>${e.ep?`<em${e.soon?' class="soon"':''}>Episode ${e.ep}${e.soon?' · '+esc(e.soon.split(' ')[0]):''}</em>`:'<em class="soon">Season 1</em>'}<b>${esc(e.guest)}</b><small>${esc(e.title)}</small></span></button></li>`).join('');
+$('plist').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)show(+b.dataset.i)});
+document.addEventListener('click',ev=>{
+  const a=ev.target.closest('[data-play]');if(!a)return;
+  ev.preventDefault();show(+a.dataset.play);
+  $('watch').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+});
+/* Start on the newest episode that's out */
+show(EPS.reduce((m,e,i)=>!e.soon&&(e.ep||0)>(EPS[m].ep||0)?i:m,0));
+}
+
+/* Reveal effect: sections fade gently in as they scroll into view and out as they scroll away */
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+  document.documentElement.classList.add('rv-on');
+  const h1=document.querySelector('.hero h1');
+  h1.setAttribute('aria-label',h1.textContent.trim());
+  h1.innerHTML=h1.textContent.trim().split(/\s+/).map((w,i)=>`<span class="w" aria-hidden="true"><span style="--wd:${(i*.07).toFixed(2)}s">${w}</span></span>`).join(' ');
+  const groups=new Map();/* swipe rows: the row is watched and shows or hides all its cards, so half-swiped cards stay visible */
+  const solo=[];
+  const mark=(el,kind,row)=>{
+    if(el.closest('.rv')||el.querySelector('.rv'))return;
+    el.classList.add('rv');if(kind)el.classList.add(kind);
+    if(row){if(!groups.has(row))groups.set(row,[]);groups.get(row).push(el)}else solo.push(el);
+  };
+  mark(h1,'words');
+  [['.hero .wrap>div>:not(h1)',''],['.hero .ep-card',''],['.facts .wrap',''],['.wgrid>*',''],
+   ['.host>img',''],['.host>div',''],['.pgrid',''],['.more',''],['.film',''],['.ig-card',''],['.join>.card',''],
+   ['main .kick, main h2, .season .sub, .motto, .more-h, .note, .onset .lab, .ig-top>p','']
+  ].forEach(([sel,kind])=>document.querySelectorAll(sel).forEach(el=>mark(el,kind)));
+  const show=(list)=>{/* stagger whatever arrives together, top-left first */
+    list.sort((a,b)=>{const r=a.getBoundingClientRect(),q=b.getBoundingClientRect();return (r.top-q.top)||(r.left-q.left)})
+      .forEach((el,i)=>{el.style.setProperty('--rd',Math.min(i*.12,.48).toFixed(2)+'s');el.classList.remove('above');el.classList.add('in')});
+  };
+  const hide=(el,above)=>{el.classList.remove('in');el.classList.toggle('above',above)};
+  const io=new IntersectionObserver(es=>{
+    const enter=[];
+    for(const e of es){
+      const rh=e.rootBounds?e.rootBounds.height:innerHeight;
+      const seen=e.intersectionRect.height/Math.max(1,Math.min(e.boundingClientRect.height,rh));
+      const els=groups.get(e.target)||[e.target];
+      if(seen>=.2)enter.push(...els.filter(el=>!el.classList.contains('in')));
+      else if(seen<.08){const above=e.boundingClientRect.top<(e.rootBounds?e.rootBounds.top:0);els.forEach(el=>hide(el,above))}
+    }
+    if(enter.length)show(enter);
+  },{rootMargin:'-8% 0px -4% 0px',threshold:[0,.04,.08,.12,.16,.2,.3,.45,.6,.8,1]});
+  /* start after the hidden state has painted, so the hero animates in on load */
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{solo.forEach(el=>io.observe(el));groups.forEach((_,row)=>io.observe(row))}));
+}
+
+/* Mobile menu */
+{
+const hd=document.querySelector('header'),btn=hd.querySelector('.menu-btn'),panel=document.getElementById('mnav'),mq=matchMedia('(max-width:860px)');
+const set=open=>{hd.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);document.documentElement.classList.toggle('menu-open',open);
+  btn.querySelector('.sr').textContent=open?'Close menu':'Menu';
+  if(mq.matches)panel.inert=!open;};
+const close=(focus)=>{if(!hd.classList.contains('open'))return;set(false);if(focus)btn.focus()};
+btn.onclick=()=>{const open=!hd.classList.contains('open');set(open);if(open)panel.querySelector('a').focus({preventScroll:true})};
+panel.addEventListener('click',e=>{if(e.target.closest('a'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+document.addEventListener('click',e=>{if(!hd.contains(e.target))close()});
+const sync=()=>{if(!mq.matches){set(false);panel.inert=false}else panel.inert=!hd.classList.contains('open')};
+mq.addEventListener('change',sync);sync();
+/* highlight the section you are in */
+const map=new Map([...panel.querySelectorAll(':scope>a')].map(a=>[document.querySelector(a.getAttribute('href')),a]).filter(([sec])=>sec));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{const a=map.get(e.target);if(e.isIntersecting){map.forEach(x=>x.removeAttribute('aria-current'));a.setAttribute('aria-current','true')}}),{rootMargin:'-45% 0px -50% 0px'});
+map.forEach((_,sec)=>spy.observe(sec));
+}
+</script>
+</body>
+</html>
