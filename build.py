@@ -51,7 +51,7 @@ RATES = [
 ]
 SOCIAL = [
     ("YouTube", "https://www.youtube.com/@businesscarpentry", "Full episodes"),
-    ("Instagram", "https://www.instagram.com/businesscarpentry", "Reels and posts"),
+    # Instagram removed for now (Dec 2026): ("Instagram", "https://www.instagram.com/businesscarpentry", "Reels and posts"),
     ("TikTok", "https://www.tiktok.com/@businesscarpentry", "Short clips"),
     ("Facebook", "https://www.facebook.com/businesscarpentry", "Clips and community"),
 ]
@@ -168,7 +168,7 @@ html = f'''<!DOCTYPE html>
         <div data-reveal><dt>Format</dt><dd>Video podcast, about 60 minutes</dd></div>
         <div data-reveal><dt>Host</dt><dd>Esther Nicholas</dd></div>
         <div data-reveal><dt>Guests</dt><dd>Founders, operators and makers</dd></div>
-        <div data-reveal><dt>Watch</dt><dd>YouTube, plus clips on Instagram, TikTok and Facebook</dd></div>
+        <div data-reveal><dt>Watch</dt><dd>YouTube, plus clips on TikTok and Facebook</dd></div>
       </dl>
     </div>
   </div>
