@@ -74,8 +74,9 @@
 // coming soon: countdown, then switch to "out now"
 (() => {
   const sec = document.getElementById('soon'), cd = document.getElementById('cd');
-  if (!sec || !cd) return;
+  if (!sec) return;
   new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { sec.classList.add('on'); o.disconnect(); } }), { threshold: .2 }).observe(sec);
+  if (!cd) return; // no countdown when the section shows an episode that is already out
   const end = Date.parse(cd.dataset.target), pad = n => String(n).padStart(2, '0');
   const u = k => cd.querySelector(`[data-u="${k}"]`);
   const tick = () => {

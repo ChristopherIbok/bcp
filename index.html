@@ -126,7 +126,8 @@ section:not(.hero){padding:clamp(72px,10vw,130px) 0}
 .eps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
 @media(max-width:1000px){.eps{grid-template-columns:repeat(2,minmax(0,1fr))}.ep:first-child{grid-column:1/-1}}
 .ep{text-decoration:none;display:block;--dl:.1s}
-.ep:nth-child(2){--dl:.25s}.ep:nth-child(3){--dl:.4s}
+.ep:nth-child(2){--dl:.25s}.ep:nth-child(3){--dl:.4s}.ep:nth-child(4){--dl:.55s}
+@media(min-width:1001px){.ep:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:clamp(28px,4vw,56px)}.ep:first-child .ep-img{grid-column:1;grid-row:1/-1}.ep:first-child .ep-n,.ep:first-child .ep-q,.ep:first-child .ep-g{grid-column:2}.ep:first-child .ep-n{grid-row:2;margin-top:0}.ep:first-child .ep-q{grid-row:3;font-size:clamp(30px,2.8vw,42px)}.ep:first-child .ep-g{grid-row:4}}
 .ep-img{position:relative;display:block;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:#1d1726}
 .ep-img img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
 .ep:hover .ep-img img{transform:scale(1.05)}
@@ -295,12 +296,12 @@ html:not(.js) .ph figcaption{opacity:1;transform:none}
   <div class="hero-photo" aria-hidden="true"><img src="img/hero-set.jpg" alt="" width="1400" height="554" data-parallax="0.12"></div>
   <div class="hero-in">
     <div class="hero-txt">
-      <a class="pill" data-reveal href="#soon"><b>Coming soon</b><span>Episode 04 drops Tuesday 22 December</span><i aria-hidden="true">→</i></a>
+      <a class="pill" data-reveal href="#soon"><b>Out now</b><span>Episode 04 with Bobby Friga</span><i aria-hidden="true">→</i></a>
       <p class="kicker" data-reveal>Long-form video podcast · New episodes on YouTube</p>
       <h1 data-reveal>What does it take to build a business that lasts?</h1>
       <p class="lede" data-reveal>Each episode, host Esther Nicholas sits down with one business owner for an honest conversation about how they built it: the money, the people, the mistakes and what they would do differently.</p>
       <div class="cta" data-reveal>
-        <a class="btn btn-y" href="https://youtu.be/lDmTi0t4nnw" target="_blank" rel="noopener">Watch the latest episode</a>
+        <a class="btn btn-y" href="https://youtu.be/ajObHlRsL84" target="_blank" rel="noopener">Watch the latest episode</a>
         <a class="btn btn-o" href="#sponsor">Sponsor a segment</a>
       </div>
     </div>
@@ -315,16 +316,13 @@ html:not(.js) .ph figcaption{opacity:1;transform:none}
   <div class="soon-bg" aria-hidden="true"><img src="img/hero-set.jpg" alt="" width="1400" height="554" loading="lazy" data-parallax="0.1"></div>
   <div class="soon-glow" aria-hidden="true"></div>
   <div class="wrap soon-in">
-    <p class="soon-tag" data-reveal><span class="live-dot" aria-hidden="true"></span><span id="soon-tag">Episode 04 · New episode</span></p>
-    <h2 class="soon-h" id="soon-h"><span class="sw1">Coming</span> <span class="sw2"><span>Soon</span></span></h2>
-    <p class="soon-q" data-reveal id="soon-q">Who takes the chair next?</p>
-    <p class="soon-date" data-reveal><b>Tuesday 22 December</b><span>5pm UK · 6pm Lagos · 12pm New York</span></p>
-    <div class="cd" id="cd" data-target="2026-12-22T17:00:00Z" data-reveal role="timer" aria-label="Time until Episode 04 goes live">
-      <div><b data-u="d">--</b><span>Days</span></div><div><b data-u="h">--</b><span>Hours</span></div><div><b data-u="m">--</b><span>Minutes</span></div><div><b data-u="s">--</b><span>Seconds</span></div>
-    </div>
+    <p class="soon-tag" data-reveal><span class="live-dot" aria-hidden="true"></span><span id="soon-tag">Episode 04 · Now on YouTube</span></p>
+    <h2 class="soon-h" id="soon-h"><span class="sw1">Out</span> <span class="sw2"><span>Now</span></span></h2>
+    <p class="soon-q" data-reveal id="soon-q">Can ₦200K start a music side hustle?</p>
+    <p class="soon-date" data-reveal><b>with Bobby Friga</b><span>Gospel artist and entrepreneur</span></p>
     <div class="cta" data-reveal id="soon-cta">
-      <a class="btn btn-y" href="https://www.youtube.com/@businesscarpentry?sub_confirmation=1" target="_blank" rel="noopener">Subscribe so you don't miss it</a>
-      <a class="btn btn-o" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Business%20Carpentry%20Podcast%3A%20Episode%2004%20premiere&dates=20261222T170000Z/20261222T180000Z&details=New%20episode%20on%20YouTube%3A%20https%3A//www.youtube.com/%40businesscarpentry&location=https%3A//www.youtube.com/%40businesscarpentry" target="_blank" rel="noopener">Add to calendar</a>
+      <a class="btn btn-y" href="https://youtu.be/ajObHlRsL84" target="_blank" rel="noopener">Watch Episode 04</a>
+      <a class="btn btn-o" href="https://www.youtube.com/@businesscarpentry?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
     </div>
   </div>
 </section>
@@ -371,6 +369,12 @@ html:not(.js) .ph figcaption{opacity:1;transform:none}
     <div class="head"><div><p class="label" data-reveal>Episodes</p><h2 data-reveal>Watch the latest conversations.</h2></div>
     <a class="btn btn-y" data-reveal href="https://www.youtube.com/@businesscarpentry" target="_blank" rel="noopener">All episodes on YouTube</a></div>
     <div class="eps">
+<a class="ep" data-reveal href="https://youtu.be/ajObHlRsL84" target="_blank" rel="noopener">
+  <span class="ep-img"><img src="img/ep-ajObHlRsL84.jpg" alt="Episode 04 thumbnail" loading="lazy" width="1280" height="720"><span class="play" aria-hidden="true"></span></span>
+  <span class="ep-n">Episode 04</span>
+  <span class="ep-q">Can ₦200K start a music side hustle?</span>
+  <span class="ep-g">with Bobby Friga, Gospel artist and entrepreneur</span>
+</a>
 <a class="ep" data-reveal href="https://youtu.be/lDmTi0t4nnw" target="_blank" rel="noopener">
   <span class="ep-img"><img src="img/ep-lDmTi0t4nnw.jpg" alt="Episode 03 thumbnail" loading="lazy" width="1280" height="720"><span class="play" aria-hidden="true"></span></span>
   <span class="ep-n">Episode 03</span>
@@ -534,8 +538,9 @@ html:not(.js) .ph figcaption{opacity:1;transform:none}
 // coming soon: countdown, then switch to "out now"
 (() => {
   const sec = document.getElementById('soon'), cd = document.getElementById('cd');
-  if (!sec || !cd) return;
+  if (!sec) return;
   new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { sec.classList.add('on'); o.disconnect(); } }), { threshold: .2 }).observe(sec);
+  if (!cd) return; // no countdown when the section shows an episode that is already out
   const end = Date.parse(cd.dataset.target), pad = n => String(n).padStart(2, '0');
   const u = k => cd.querySelector(`[data-u="${k}"]`);
   const tick = () => {

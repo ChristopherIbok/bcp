@@ -22,6 +22,8 @@ def logo_svg(cls, title=True):
 
 
 EPISODES = [
+    dict(n="04", id="ajObHlRsL84", q="Can ₦200K start a music side hustle?",
+         guest="Bobby Friga", role="Gospel artist and entrepreneur"),
     dict(n="03", id="lDmTi0t4nnw", q="Can you start a food business for under $10?",
          guest="Emem Sampson", role="CEO, GeeCee Home Foods"),
     dict(n="02", id="ueBZzeAKEHk", q="Should you ever owe your staff salaries?",
@@ -56,7 +58,7 @@ SOCIAL = [
 EMAIL = "businesscarpentrypodcast@gmail.com"
 YT = SOCIAL[0][1]
 
-# next episode teaser (Coming Soon section); switches to "Out now" by itself once the time passes
+# next episode teaser (no longer used: the #soon section now features the latest episode, EPISODES[0])
 NEXT = dict(n="04", day="Tuesday 22 December", iso="2026-12-22T17:00:00Z", gcal="20261222T170000Z/20261222T180000Z",
             times="5pm UK · 6pm Lagos · 12pm New York", q="Who takes the chair next?")
 from urllib.parse import quote
@@ -119,7 +121,7 @@ html = f'''<!DOCTYPE html>
   <div class="hero-photo" aria-hidden="true"><img src="img/hero-set.jpg" alt="" width="1400" height="554" data-parallax="0.12"></div>
   <div class="hero-in">
     <div class="hero-txt">
-      <a class="pill" data-reveal href="#soon"><b>Coming soon</b><span>Episode {NEXT["n"]} drops {NEXT["day"].split()[0]} {" ".join(NEXT["day"].split()[1:])}</span><i aria-hidden="true">→</i></a>
+      <a class="pill" data-reveal href="#soon"><b>Out now</b><span>Episode {EPISODES[0]["n"]} with {EPISODES[0]["guest"]}</span><i aria-hidden="true">→</i></a>
       <p class="kicker" data-reveal>Long-form video podcast · New episodes on YouTube</p>
       <h1 data-reveal>What does it take to build a business that lasts?</h1>
       <p class="lede" data-reveal>Each episode, host Esther Nicholas sits down with one business owner for an honest conversation about how they built it: the money, the people, the mistakes and what they would do differently.</p>
@@ -139,16 +141,13 @@ html = f'''<!DOCTYPE html>
   <div class="soon-bg" aria-hidden="true"><img src="img/hero-set.jpg" alt="" width="1400" height="554" loading="lazy" data-parallax="0.1"></div>
   <div class="soon-glow" aria-hidden="true"></div>
   <div class="wrap soon-in">
-    <p class="soon-tag" data-reveal><span class="live-dot" aria-hidden="true"></span><span id="soon-tag">Episode {NEXT["n"]} · New episode</span></p>
-    <h2 class="soon-h" id="soon-h"><span class="sw1">Coming</span> <span class="sw2"><span>Soon</span></span></h2>
-    <p class="soon-q" data-reveal id="soon-q">{NEXT["q"]}</p>
-    <p class="soon-date" data-reveal><b>{NEXT["day"]}</b><span>{NEXT["times"]}</span></p>
-    <div class="cd" id="cd" data-target="{NEXT["iso"]}" data-reveal role="timer" aria-label="Time until Episode {NEXT["n"]} goes live">
-      <div><b data-u="d">--</b><span>Days</span></div><div><b data-u="h">--</b><span>Hours</span></div><div><b data-u="m">--</b><span>Minutes</span></div><div><b data-u="s">--</b><span>Seconds</span></div>
-    </div>
+    <p class="soon-tag" data-reveal><span class="live-dot" aria-hidden="true"></span><span id="soon-tag">Episode {EPISODES[0]["n"]} · Now on YouTube</span></p>
+    <h2 class="soon-h" id="soon-h"><span class="sw1">Out</span> <span class="sw2"><span>Now</span></span></h2>
+    <p class="soon-q" data-reveal id="soon-q">{EPISODES[0]["q"]}</p>
+    <p class="soon-date" data-reveal><b>with {EPISODES[0]["guest"]}</b><span>{EPISODES[0]["role"]}</span></p>
     <div class="cta" data-reveal id="soon-cta">
-      <a class="btn btn-y" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">Subscribe so you don't miss it</a>
-      <a class="btn btn-o" href="{gcal}" target="_blank" rel="noopener">Add to calendar</a>
+      <a class="btn btn-y" href="https://youtu.be/{EPISODES[0]["id"]}" target="_blank" rel="noopener">Watch Episode {EPISODES[0]["n"]}</a>
+      <a class="btn btn-o" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
     </div>
   </div>
 </section>
